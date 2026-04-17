@@ -1,0 +1,8 @@
+export const PHONE        = '+91 98507 59430'
+export const PHONE_HREF   = 'tel:+919850759430'
+export const EMAIL        = 'Chetanmfd99@gmail.com'
+export const EMAIL_HREF   = 'mailto:Chetanmfd99@gmail.com'
+export const ARN          = '84306'
+export const ADVISOR      = 'Chetan Ajitsingh Kachhava'
+export const BRAND        = 'Sampurna Nivesh'
+export const WA_HREF      = 'https://wa.me/919850759430'
